@@ -20,8 +20,18 @@ Modern desktop workflows require constant context-switching across browsers, app
 
 NOVA processes user commands through a structured four-stage pipeline:
 
-$$\text{Audio / Text Input} \longrightarrow \text{Speech Recognition (ASR)} \longrightarrow \text{Intent & Entity Parsing} \longrightarrow \text{Action Execution & TTS Response}$$
-
+```text
+Audio / Text Input
+        │
+        ▼
+Speech Recognition (ASR)
+        │
+        ▼
+Intent & Entity Parsing
+        │
+        ▼
+Action Execution & TTS Response
+```
 1. **Input Capture & Wake Detection:** Listens via microphone stream (or text console fallback) and filters ambient noise dynamically.
 2. **Automatic Speech Recognition (ASR):** Converts spoken audio waveforms into normalized lowercase text transcripts.
 3. **Intent Classification & Command Dispatch:** Matches parsed keywords, regular expressions, or LLM-backed intent handlers to dedicated skill modules.
